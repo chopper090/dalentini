@@ -9,7 +9,7 @@ Brand identity dell'**home restaurant DaLentini** (Messina, chef-patron Marco Le
 Il **menu della casa** si compone con il generatore **Carta**
 (`chopper090.github.io/carta/?client=dalentini`): DaLentini è uno dei suoi clienti.
 
-> Il sito pubblico (home/menu/prenota), oggi in lavorazione nella cartella `WEBSITE/` del
-> workspace, confluirà qui quando sarà ultimato.
+> Il sito pubblico (home/menu/prenota) è un progetto **a parte** (`WEBSITE/` → repo `DaLentini_WEB`),
+> destinato a un **dominio proprio**: resta **indipendente** da questa app, non confluisce qui.
 
 App single-file vanilla: funziona offline. Palette crema/oro/inchiostro, niente tema scuro.

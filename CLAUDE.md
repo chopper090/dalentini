@@ -19,8 +19,11 @@ Font: Pinyon/Palace Script (display), Cormorant Garamond (serif), Poppins (body)
 il link del generatore è `https://chopper090.github.io/carta/?client=dalentini` (NON un generatore
 locale: nessuna copia del motore qui).
 
-**Gotcha.** `WEBSITE/` (sito pubblico, in lavorazione fuori da questo repo) confluirà qui a sito
-ultimato. Fino ad allora non duplicare i contatti: la futura source of truth sarà il `CONFIG` del sito.
+**Gotcha — dominio.** Questa app è **brand interno**, marcata `noindex` (non deve competere nei
+motori col dominio pubblico). Il sito pubblico (`WEBSITE/` → repo `DaLentini_WEB`) va su un
+**dominio proprio** e resta **separato**: non pubblicarlo su `chopper090.github.io/dalentini/`.
+Andando live col dominio: imposta il CNAME **solo** sul repo `DaLentini_WEB`, **mai** sul repo
+utente `chopper090.github.io` (sposterebbe TUTTE le project pages sotto quel dominio).
 
 **Deploy.** GitHub Pages (`chopper090.github.io/dalentini/`). Versionare con
 `_scripts\Publish-Project.ps1`.
